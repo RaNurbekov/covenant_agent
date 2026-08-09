@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+venv/
+submission.json
+submission_test.json
+submission_bad.json
+submission_corrupted.json
+
+# Данные датасета (публичного и приватного) — не для публичного репозитория
+documents/
+data/*.csv
+data/submission_template.json
+data/ground_truth.json

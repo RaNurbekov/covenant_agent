@@ -1,0 +1,2 @@
+anthropic==0.120.2
+pymupdf==1.28.0
